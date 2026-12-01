@@ -1,20 +1,27 @@
 {
-  "fetchedAt": "2026-11-23T23:36:04.298Z",
+  "fetchedAt": "2026-12-01T01:27:43.253Z",
   "source": "https://fight.pokebattler.com/raids",
   "bosses": [
     {
-      "speciesId": "MEOWTH_ALOLA",
+      "speciesId": "GOTHITA",
       "tier": "1",
       "shiny": true,
-      "fastMove": "SCRATCH_FAST",
-      "chargedMove": "NIGHT_SLASH"
+      "fastMove": "POUND_FAST",
+      "chargedMove": "PSYBEAM"
     },
     {
-      "speciesId": "MISDREAVUS",
+      "speciesId": "KOMALA",
       "tier": "1",
       "shiny": true,
-      "fastMove": "ASTONISH_FAST",
-      "chargedMove": "SHADOW_SNEAK"
+      "fastMove": "ROLLOUT_FAST",
+      "chargedMove": "PLAY_ROUGH"
+    },
+    {
+      "speciesId": "MUNNA",
+      "tier": "1",
+      "shiny": true,
+      "fastMove": "ZEN_HEADBUTT_FAST",
+      "chargedMove": "PSYBEAM"
     },
     {
       "speciesId": "PIKACHU",
@@ -24,53 +31,39 @@
       "chargedMove": "DISCHARGE"
     },
     {
-      "speciesId": "SANDYGAST",
+      "speciesId": "STARYU",
       "tier": "1",
       "shiny": true,
-      "fastMove": "ASTONISH_FAST",
-      "chargedMove": "SAND_TOMB"
+      "fastMove": "TACKLE_FAST",
+      "chargedMove": "SWIFT"
     },
     {
-      "speciesId": "YAMASK_GALARIAN",
-      "tier": "1",
-      "shiny": true,
-      "fastMove": "ASTONISH_FAST",
-      "chargedMove": "NIGHT_SHADE"
-    },
-    {
-      "speciesId": "GOLURK",
+      "speciesId": "CLEFABLE",
       "tier": "3",
       "shiny": true,
-      "fastMove": "ASTONISH_FAST",
-      "chargedMove": "SHADOW_PUNCH"
+      "fastMove": "CHARGE_BEAM_FAST",
+      "chargedMove": "DAZZLING_GLEAM"
     },
     {
-      "speciesId": "LIEPARD",
+      "speciesId": "DRAMPA",
       "tier": "3",
       "shiny": true,
-      "fastMove": "CHARM_FAST",
-      "chargedMove": "GUNK_SHOT"
+      "fastMove": "DRAGON_BREATH_FAST",
+      "chargedMove": "OUTRAGE"
     },
     {
-      "speciesId": "MAROWAK_ALOLA",
+      "speciesId": "PYUKUMUKU",
+      "tier": "3",
+      "shiny": false,
+      "fastMove": "COUNTER_FAST",
+      "chargedMove": "MIRROR_COAT"
+    },
+    {
+      "speciesId": "WYRDEER",
       "tier": "3",
       "shiny": true,
-      "fastMove": "HEX_FAST",
-      "chargedMove": "BONE_CLUB"
-    },
-    {
-      "speciesId": "CRESSELIA",
-      "tier": "5",
-      "shiny": true,
-      "fastMove": "PSYCHO_CUT_FAST",
-      "chargedMove": "AURORA_BEAM"
-    },
-    {
-      "speciesId": "DARKRAI",
-      "tier": "5",
-      "shiny": true,
-      "fastMove": "SNARL_FAST",
-      "chargedMove": "FOCUS_BLAST"
+      "fastMove": "TACKLE_FAST",
+      "chargedMove": "STOMP"
     },
     {
       "speciesId": "DEOXYS_ATTACK",
@@ -101,26 +94,11 @@
       "chargedMove": "PSYCHO_BOOST"
     },
     {
-      "speciesId": "KYUREM_BLACK",
+      "speciesId": "REGIDRAGO",
       "tier": "5",
       "shiny": true,
-      "fastMove": "DRAGON_TAIL_FAST",
-      "chargedMove": "IRON_HEAD"
-    },
-    {
-      "speciesId": "KYUREM_WHITE",
-      "tier": "5",
-      "shiny": true,
-      "fastMove": "DRAGON_BREATH_FAST",
-      "chargedMove": "DRAGON_PULSE"
-    },
-    {
-      "speciesId": "BANETTE",
-      "megaId": "TEMP_EVOLUTION_MEGA",
-      "tier": "MEGA",
-      "shiny": true,
-      "fastMove": "HEX_FAST",
-      "chargedMove": "SHADOW_BALL"
+      "fastMove": "BITE_FAST",
+      "chargedMove": "HYPER_BEAM"
     },
     {
       "speciesId": "BEEDRILL",
@@ -163,6 +141,14 @@
       "chargedMove": "POWER_GEM"
     },
     {
+      "speciesId": "SLOWBRO",
+      "megaId": "TEMP_EVOLUTION_MEGA",
+      "tier": "MEGA",
+      "shiny": true,
+      "fastMove": "WATER_GUN_FAST",
+      "chargedMove": "WATER_PULSE"
+    },
+    {
       "speciesId": "PILOSWINE",
       "tier": "SHADOW_3",
       "shiny": true,
@@ -182,6 +168,13 @@
       "shiny": true,
       "fastMove": "BUBBLE_FAST",
       "chargedMove": "BUBBLE_BEAM"
+    },
+    {
+      "speciesId": "DIALGA",
+      "tier": "SHADOW_5",
+      "shiny": true,
+      "fastMove": "DRAGON_BREATH_FAST",
+      "chargedMove": "DRACO_METEOR"
     },
     {
       "speciesId": "TORNADUS",
