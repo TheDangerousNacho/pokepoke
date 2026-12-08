@@ -1,97 +1,146 @@
 {
-  "fetchedAt": "2026-12-01T01:27:43.253Z",
+  "fetchedAt": "2026-12-08T01:34:43.087Z",
   "source": "https://fight.pokebattler.com/raids",
   "bosses": [
     {
-      "speciesId": "GOTHITA",
+      "speciesId": "BAGON",
       "tier": "1",
       "shiny": true,
-      "fastMove": "POUND_FAST",
-      "chargedMove": "PSYBEAM"
+      "fastMove": "BITE_FAST",
+      "chargedMove": "FLAMETHROWER"
     },
     {
-      "speciesId": "KOMALA",
+      "speciesId": "DIGLETT_ALOLA",
       "tier": "1",
       "shiny": true,
-      "fastMove": "ROLLOUT_FAST",
-      "chargedMove": "PLAY_ROUGH"
+      "fastMove": "MUD_SLAP_FAST",
+      "chargedMove": "DIG"
     },
     {
-      "speciesId": "MUNNA",
+      "speciesId": "FRIGIBAX",
       "tier": "1",
       "shiny": true,
-      "fastMove": "ZEN_HEADBUTT_FAST",
-      "chargedMove": "PSYBEAM"
+      "fastMove": "DRAGON_BREATH_FAST",
+      "chargedMove": "DRAGON_CLAW"
     },
     {
-      "speciesId": "PIKACHU",
+      "speciesId": "FRILLISH",
       "tier": "1",
       "shiny": true,
-      "fastMove": "THUNDER_SHOCK_FAST",
-      "chargedMove": "DISCHARGE"
+      "fastMove": "BUBBLE_FAST",
+      "chargedMove": "NIGHT_SHADE"
     },
     {
-      "speciesId": "STARYU",
+      "speciesId": "LITTEN",
+      "tier": "1",
+      "shiny": true,
+      "fastMove": "SCRATCH_FAST",
+      "chargedMove": "FLAMETHROWER"
+    },
+    {
+      "speciesId": "SANDYGAST",
+      "tier": "1",
+      "shiny": true,
+      "fastMove": "ASTONISH_FAST",
+      "chargedMove": "SAND_TOMB"
+    },
+    {
+      "speciesId": "SHELLDER",
+      "tier": "1",
+      "shiny": true,
+      "fastMove": "ICE_SHARD_FAST",
+      "chargedMove": "BUBBLE_BEAM"
+    },
+    {
+      "speciesId": "SHINX",
       "tier": "1",
       "shiny": true,
       "fastMove": "TACKLE_FAST",
-      "chargedMove": "SWIFT"
+      "chargedMove": "DISCHARGE"
     },
     {
-      "speciesId": "CLEFABLE",
-      "tier": "3",
+      "speciesId": "TANGELA",
+      "tier": "1",
       "shiny": true,
-      "fastMove": "CHARGE_BEAM_FAST",
-      "chargedMove": "DAZZLING_GLEAM"
+      "fastMove": "VINE_WHIP_FAST",
+      "chargedMove": "GRASS_KNOT"
     },
     {
-      "speciesId": "DRAMPA",
+      "speciesId": "EXEGGUTOR_ALOLA",
       "tier": "3",
       "shiny": true,
-      "fastMove": "DRAGON_BREATH_FAST",
+      "fastMove": "BULLET_SEED_FAST",
+      "chargedMove": "SEED_BOMB"
+    },
+    {
+      "speciesId": "GARCHOMP",
+      "tier": "3",
+      "shiny": true,
+      "fastMove": "DRAGON_TAIL_FAST",
       "chargedMove": "OUTRAGE"
+    },
+    {
+      "speciesId": "HIPPOWDON",
+      "tier": "3",
+      "shiny": true,
+      "fastMove": "FIRE_FANG_FAST",
+      "chargedMove": "EARTHQUAKE"
     },
     {
       "speciesId": "PYUKUMUKU",
       "tier": "3",
-      "shiny": false,
+      "shiny": true,
       "fastMove": "COUNTER_FAST",
       "chargedMove": "MIRROR_COAT"
     },
     {
-      "speciesId": "WYRDEER",
+      "speciesId": "RAICHU",
       "tier": "3",
       "shiny": true,
-      "fastMove": "TACKLE_FAST",
-      "chargedMove": "STOMP"
+      "fastMove": "VOLT_SWITCH_FAST",
+      "chargedMove": "BRICK_BREAK"
     },
     {
-      "speciesId": "DEOXYS_ATTACK",
-      "tier": "5",
+      "speciesId": "RHYDON",
+      "tier": "3",
       "shiny": true,
-      "fastMove": "ZEN_HEADBUTT_FAST",
-      "chargedMove": "PSYCHO_BOOST"
+      "fastMove": "MUD_SLAP_FAST",
+      "chargedMove": "SURF"
     },
     {
-      "speciesId": "DEOXYS_DEFENSE",
-      "tier": "5",
+      "speciesId": "RILLABOOM",
+      "tier": "3",
       "shiny": true,
-      "fastMove": "ZEN_HEADBUTT_FAST",
-      "chargedMove": "PSYCHO_BOOST"
+      "fastMove": "SCRATCH_FAST",
+      "chargedMove": "ENERGY_BALL"
     },
     {
-      "speciesId": "DEOXYS_NORMAL",
+      "speciesId": "COBALION",
       "tier": "5",
       "shiny": true,
-      "fastMove": "ZEN_HEADBUTT_FAST",
-      "chargedMove": "PSYCHO_BOOST"
+      "fastMove": "METAL_CLAW_FAST",
+      "chargedMove": "CLOSE_COMBAT"
     },
     {
-      "speciesId": "DEOXYS_SPEED",
+      "speciesId": "HEATRAN",
       "tier": "5",
       "shiny": true,
-      "fastMove": "ZEN_HEADBUTT_FAST",
-      "chargedMove": "PSYCHO_BOOST"
+      "fastMove": "FIRE_SPIN_FAST",
+      "chargedMove": "FIRE_BLAST"
+    },
+    {
+      "speciesId": "LATIAS",
+      "tier": "5",
+      "shiny": true,
+      "fastMove": "DRAGON_BREATH_FAST",
+      "chargedMove": "PSYCHIC"
+    },
+    {
+      "speciesId": "LATIOS",
+      "tier": "5",
+      "shiny": true,
+      "fastMove": "DRAGON_BREATH_FAST",
+      "chargedMove": "PSYCHIC"
     },
     {
       "speciesId": "REGIDRAGO",
@@ -101,44 +150,33 @@
       "chargedMove": "HYPER_BEAM"
     },
     {
-      "speciesId": "BEEDRILL",
-      "megaId": "TEMP_EVOLUTION_MEGA",
-      "tier": "MEGA",
+      "speciesId": "REGIELEKI",
+      "tier": "5",
       "shiny": true,
-      "fastMove": "INFESTATION_FAST",
-      "chargedMove": "SLUDGE_BOMB"
+      "fastMove": "THUNDER_SHOCK_FAST",
+      "chargedMove": "HYPER_BEAM"
     },
     {
-      "speciesId": "HOUNDOOM",
-      "megaId": "TEMP_EVOLUTION_MEGA",
-      "tier": "MEGA",
+      "speciesId": "TERRAKION",
+      "tier": "5",
       "shiny": true,
-      "fastMove": "SNARL_FAST",
-      "chargedMove": "CRUNCH"
+      "fastMove": "SMACK_DOWN_FAST",
+      "chargedMove": "CLOSE_COMBAT"
     },
     {
-      "speciesId": "MANECTRIC",
-      "megaId": "TEMP_EVOLUTION_MEGA",
-      "tier": "MEGA",
+      "speciesId": "VIRIZION",
+      "tier": "5",
       "shiny": true,
-      "fastMove": "SNARL_FAST",
-      "chargedMove": "THUNDER"
+      "fastMove": "QUICK_ATTACK_FAST",
+      "chargedMove": "CLOSE_COMBAT"
     },
     {
-      "speciesId": "METAGROSS",
+      "speciesId": "GENGAR",
       "megaId": "TEMP_EVOLUTION_MEGA",
       "tier": "MEGA",
       "shiny": true,
-      "fastMove": "BULLET_PUNCH_FAST",
-      "chargedMove": "PSYCHIC"
-    },
-    {
-      "speciesId": "SABLEYE",
-      "megaId": "TEMP_EVOLUTION_MEGA",
-      "tier": "MEGA",
-      "shiny": true,
-      "fastMove": "SHADOW_CLAW_FAST",
-      "chargedMove": "POWER_GEM"
+      "fastMove": "SUCKER_PUNCH_FAST",
+      "chargedMove": "SHADOW_BALL"
     },
     {
       "speciesId": "SLOWBRO",
@@ -149,25 +187,25 @@
       "chargedMove": "WATER_PULSE"
     },
     {
-      "speciesId": "PILOSWINE",
+      "speciesId": "LAPRAS",
       "tier": "SHADOW_3",
       "shiny": true,
-      "fastMove": "ICE_SHARD_FAST",
-      "chargedMove": "AVALANCHE"
+      "fastMove": "FROST_BREATH_FAST",
+      "chargedMove": "HYDRO_PUMP"
     },
     {
-      "speciesId": "POLIWHIRL",
+      "speciesId": "ONIX",
       "tier": "SHADOW_3",
       "shiny": true,
-      "fastMove": "BUBBLE_FAST",
-      "chargedMove": "WATER_PULSE"
+      "fastMove": "ROCK_THROW_FAST",
+      "chargedMove": "SAND_TOMB"
     },
     {
-      "speciesId": "PRINPLUP",
+      "speciesId": "STANTLER",
       "tier": "SHADOW_3",
       "shiny": true,
-      "fastMove": "BUBBLE_FAST",
-      "chargedMove": "BUBBLE_BEAM"
+      "fastMove": "TACKLE_FAST",
+      "chargedMove": "STOMP"
     },
     {
       "speciesId": "DIALGA",
@@ -175,13 +213,6 @@
       "shiny": true,
       "fastMove": "DRAGON_BREATH_FAST",
       "chargedMove": "DRACO_METEOR"
-    },
-    {
-      "speciesId": "TORNADUS",
-      "tier": "SHADOW_5",
-      "shiny": true,
-      "fastMove": "BITE_FAST",
-      "chargedMove": "GRASS_KNOT"
     }
   ]
 }
